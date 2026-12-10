@@ -116,6 +116,7 @@
 
     eventResize(event, delta, revertFunc) {
       this.handleEventChange(event, revertFunc);
+      this.save();
     }
 
     eventDrop(event, delta, revertFunc) {
